@@ -1,0 +1,9 @@
+# Core dependencies
+agentscope>=0.1.0
+numpy>=1.24.0
+colorama>=0.4.6
+python-dotenv>=1.0.0
+openai>=1.0.0
+
+# Optional
+# ruff>=0.1.0  # For linting
